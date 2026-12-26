@@ -1163,8 +1163,11 @@ class BWSymbPrismRegressor(BaseEstimator, RegressorMixin):
 
         max_fit_rows = min(n, 900)
         perm = rng.permutation(n)[:max_fit_rows]
-        n_val = max(30, int(0.20 * len(perm)))
+        n_val = max(1, min(max(1, len(perm) // 3), max(30, int(0.20 * len(perm)))))
         va_idx, tr_idx = perm[:n_val], perm[n_val:]
+        if len(tr_idx) == 0:
+            tr_idx = perm
+            va_idx = perm
         X_tr, y_tr = X_arr[tr_idx], y_arr[tr_idx]
         X_va, y_va = X_arr[va_idx], y_arr[va_idx]
 
