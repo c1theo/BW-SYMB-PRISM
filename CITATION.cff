@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "BW-SYMB-PRISM v2: Achieving 4-of-4 Noise-Level Leadership on UPenn SRBench via Exact Monomial Factor-Chain Separation, Pure-Subspace Elimination, and Instrumental-Variable Rational Regression"
+message: "If you use BW-SYMB-PRISM in academic or engineering work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd (https://bespokeworks.ai), Birmingham, United Kingdom"
+repository-code: "https://github.com/c1theo/BW-SYMB-PRISM"
+url: "https://bespokeworks.ai"
+license: Apache-2.0
+version: "2.0.0"
+date-released: "2026-12-26"
+keywords:
+  - symbolic-regression
+  - srbench
+  - feynman-equations
+  - strogatz-odes
+  - scientific-discovery
+  - instrumental-variables
+  - scikit-learn
